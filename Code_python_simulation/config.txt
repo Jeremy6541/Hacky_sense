@@ -1,0 +1,19 @@
+[SQLITE]
+database_path = /chemin/vers/BD_BMI323.db
+
+
+[INFLUXDB3_SERVEUR_1]
+host = 10.240.2.201
+port = 8181
+database = BMI323
+token = SERVEUR_INFLUXDB3_AUTH_TOKEN
+
+[INFLUXDB3_SERVEUR_2]
+host = 10.240.2.125
+port = 8181
+database = BMI323
+token = DEUXIEME_TOKEN
+
+[SIMULATION]
+frequency = 10
+default_duration = 90
