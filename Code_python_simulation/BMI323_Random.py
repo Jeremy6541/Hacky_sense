@@ -18,6 +18,9 @@ from influxdb_client_3 import InfluxDBClient3
 # id_partie : Identifiant de la partie
 
 #VARIABLES SQLITE
+### stock qui va dans la base influxdb3
+## stock qui est dans la base sqlite
+
 # id_partie : Identifiant de la partie
 # heure : Heure du coup
 # temps_ecoule : Temps écoulé dans la partie

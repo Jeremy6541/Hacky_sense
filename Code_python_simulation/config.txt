@@ -1,5 +1,5 @@
 [SQLITE]
-database_path = /chemin/vers/BD_BMI323.db
+database_path = C:\Users\AraGr\OneDrive\Bureau\Cegep\Cegep Session 5\Projet_fin_DEC\Hacky_sense\Code_python_simulation\bmi323.db
 
 
 [INFLUXDB3_SERVEUR_1]
@@ -13,6 +13,12 @@ host = 10.240.2.125
 port = 8181
 database = BMI323
 token = DEUXIEME_TOKEN
+
+[MQTT]
+host = 127.0.0.1
+port = 1883
+username =
+password =
 
 [SIMULATION]
 frequency = 10
